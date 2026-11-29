@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <config>
-	<fields name="params">
 		<fieldset name="display" label="COM_IDENTITYMANAGER_CONFIG_DISPLAY_LABEL">
 			<field name="connections_title" type="text" label="COM_IDENTITYMANAGER_CONFIG_CONNECTIONS_TITLE_LABEL" default="" filter="string" />
 			<field name="connections_intro" type="editor" label="COM_IDENTITYMANAGER_CONFIG_CONNECTIONS_INTRO_LABEL" description="COM_IDENTITYMANAGER_CONFIG_CONNECTIONS_INTRO_DESC" filter="safehtml" buttons="true" hide="readmore,pagebreak" />
@@ -31,5 +30,4 @@
             <field name="idp_verified_email" type="radio" layout="joomla.form.field.radio.switcher" label="COM_IDENTITYMANAGER_CONFIG_IDP_VERIFIED" description="COM_IDENTITYMANAGER_CONFIG_IDP_VERIFIED_DESC" default="0" filter="integer"><option value="0">JNO</option><option value="1">JYES</option></field>
         </fieldset>
         <fieldset name="permissions" label="JCONFIG_PERMISSIONS_LABEL"><field name="rules" type="rules" label="JCONFIG_PERMISSIONS_LABEL" filter="rules" validate="rules" component="com_identitymanager" section="component" /></fieldset>
-	</fields>
 </config>
